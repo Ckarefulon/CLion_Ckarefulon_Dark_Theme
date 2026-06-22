@@ -1,0 +1,24 @@
+<idea-plugin>
+    <id>com.ckarefulon.clion.darktheme</id>
+    <name>Ckarefulon_Dark_Theme</name>
+    <version>2.7.0</version>
+    <vendor>Careful S.</vendor>
+
+    <description><![CDATA[
+        Ckarefulon dark theme for CLion.
+        Brand purple: #5d4ea8. Accent cyan: #24f0ea.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider
+                id="com.ckarefulon.clion.darktheme.theme"
+                path="/themes/Ckarefulon_Dark_Theme.theme.json"
+                targetUi="new"/>
+
+        <bundledColorScheme
+                id="Ckarefulon_Dark_Theme"
+                path="Ckarefulon_Dark_Theme"/>
+    </extensions>
+</idea-plugin>
